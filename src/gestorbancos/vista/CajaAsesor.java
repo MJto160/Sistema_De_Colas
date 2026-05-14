@@ -16,8 +16,9 @@ import javax.swing.ImageIcon;
 public class CajaAsesor extends javax.swing.JFrame {
     private gestorbancos.vista.Asesor Asesori;
     public void setAsesori(gestorbancos.vista.Asesor p) { this.Asesori = p; }
+    
     private gestorbancos.vista.Principal Padre;
-    public void setAsesori(gestorbancos.vista.Principal p) { this.Padre = p; }
+    public void setPadre(gestorbancos.vista.Principal p) { this.Padre = p; }
     private CardLayout cardLayout;
     public CajaAsesor() {
         initComponents();

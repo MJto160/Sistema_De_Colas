@@ -68,7 +68,7 @@ public void setPadre(gestorbancos.vista.Principal p) { this.Padre = p; }
         jLabel1.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         jLabel1.setText("Panel de Control Central");
 
-        btnHistorial.setBackground(new java.awt.Color(0, 153, 153));
+        btnHistorial.setBackground(new java.awt.Color(0, 102, 102));
         btnHistorial.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         btnHistorial.setForeground(new java.awt.Color(255, 255, 255));
         btnHistorial.setText("Historial");
@@ -78,7 +78,7 @@ public void setPadre(gestorbancos.vista.Principal p) { this.Padre = p; }
             }
         });
 
-        btnAtencion.setBackground(new java.awt.Color(0, 153, 153));
+        btnAtencion.setBackground(new java.awt.Color(0, 102, 102));
         btnAtencion.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         btnAtencion.setForeground(new java.awt.Color(255, 255, 255));
         btnAtencion.setText("Clientes en Atencion");
@@ -88,7 +88,7 @@ public void setPadre(gestorbancos.vista.Principal p) { this.Padre = p; }
             }
         });
 
-        btnClientes.setBackground(new java.awt.Color(0, 153, 153));
+        btnClientes.setBackground(new java.awt.Color(0, 102, 102));
         btnClientes.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         btnClientes.setForeground(new java.awt.Color(255, 255, 255));
         btnClientes.setText("Cola de Clientes");
@@ -98,7 +98,7 @@ public void setPadre(gestorbancos.vista.Principal p) { this.Padre = p; }
             }
         });
 
-        btnConexion.setBackground(new java.awt.Color(0, 153, 153));
+        btnConexion.setBackground(new java.awt.Color(0, 102, 102));
         btnConexion.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         btnConexion.setForeground(new java.awt.Color(255, 255, 255));
         btnConexion.setText("Estado de Conexion");

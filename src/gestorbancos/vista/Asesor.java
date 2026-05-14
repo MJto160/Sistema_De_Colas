@@ -207,10 +207,9 @@ public class Asesor extends javax.swing.JFrame {
 
     private void btnSiguienteActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnSiguienteActionPerformed
     CajaAsesor frm = new CajaAsesor();
-    frm.setAsesori(this);                
-    frm.setLocationRelativeTo(this);
+    frm.setPadre(Padre);
     frm.setVisible(true);
-    this.setVisible(false);
+    this.dispose();
     }//GEN-LAST:event_btnSiguienteActionPerformed
 
     /**

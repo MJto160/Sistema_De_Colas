@@ -17,7 +17,7 @@ public class CajaPrioritaria extends javax.swing.JFrame {
     private gestorbancos.vista.Prioritaria Prioridad;
     public void setPrioridad(gestorbancos.vista.Prioritaria p) { this.Prioridad = p; }
     private gestorbancos.vista.Principal Padre;
-    public void setAsesori(gestorbancos.vista.Principal p) { this.Padre = p; }
+    public void setPadre(gestorbancos.vista.Principal p) { this.Padre = p; }
     PlaceHolder1 holder;
     private CardLayout cardLayout;
     public CajaPrioritaria() {

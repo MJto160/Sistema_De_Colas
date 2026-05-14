@@ -187,10 +187,9 @@ public class Prioritaria extends javax.swing.JFrame {
 
     private void btnSiguienteActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnSiguienteActionPerformed
     CajaPrioritaria frm = new CajaPrioritaria();
-    frm.setPrioridad(this);                
-    frm.setLocationRelativeTo(this);
+    frm.setPadre(Padre);
     frm.setVisible(true);
-    this.setVisible(false);
+    this.dispose();
     }//GEN-LAST:event_btnSiguienteActionPerformed
 
     /**
